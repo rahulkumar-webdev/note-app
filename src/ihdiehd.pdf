@@ -1,0 +1,34 @@
+// so you have one arrey []
+//  const [store, setStore] = useState([])
+
+//  convet to this 
+//  const [store, setStore] = useState(JSON.parse(localStroage.get("value)) || [])
+
+// JSON.parse(localStroage.get("value)) or empty erray []
+//  how to use 
+
+//  to store the value and to update the vale we use same thing 
+
+//  localStroage.setItem("value", JSON.stringify(store))
+
+
+//  now how we will use above line 
+//   imagine a function, so when you click any button you want to add or remove some thing ok 
+
+//   example : function clicked (){
+//     const val = [...store]
+//     val.push({value,value2}) => our value what ever we have to add
+//     setStore(val)
+//  localStroage.setItem("value",JSON.stringify(val))
+
+//   }
+
+//   now remobing
+
+//   same one function needed 
+//   function remove (idx ) {
+      const copy = [...store]
+      copy.splice(Idx,1);
+      setstore (copy)
+      localStorage.setItem("value",JSON.stringify(copy))
+//   }
